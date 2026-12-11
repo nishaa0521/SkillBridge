@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <h1><i class="bi bi-person-plus-fill"></i> Student Registration</h1>
+
+        <p><i class="bi bi-stars"></i> Register Now!</p>
+
+        <nav class="nav">
+
+            <button><a href="index.html"><i class="bi bi-house-fill"></i> Home</a></button> |
+
+            <button><a href="About us.html"><i class="bi bi-info-circle-fill"></i> About Us</a></button> |
+
+            <button><a href="Skill training.html"><i class="bi bi-book-half"></i> Course Catalog</a></button> |
+
+            <button><a href="student-dashboard.html"><i class="bi bi-speedometer2"></i> Student Dashboard</a></button> |
+
+            <button><a href="achievements.html"><i class="bi bi-trophy-fill"></i> Achievements</a></button> |
+
+            <button><a href="contact.html"><i class="bi bi-envelope-fill"></i> Contact</a></button>
+
+        </nav>
+
+    </header>
+
+    <br>
+
+    <form id="registrationForm">
+
+        <section>
+            <h2><i class="bi bi-person-vcard-fill"></i> Personal Details</h2>
+
+            <label for="name"><i class="bi bi-person-fill"></i> Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="dob"><i class="bi bi-calendar-date-fill"></i> Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+
+            <label for="age"><i class="bi bi-hourglass-split"></i> Age:</label>
+            <input type="number" id="age" name="age" min="15" max="100">
+            <br><br>
+
+            <label><i class="bi bi-gender-ambiguous"></i> Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label for="photo"><i class="bi bi-camera-fill"></i> Profile Photo:</label>
+            <input type="file" id="photo" name="photo">
+        </section>
+
+        <br>
+
+        <section>
+            <h2><i class="bi bi-person-lines-fill"></i> Contact Details</h2>
+
+            <label for="email"><i class="bi bi-envelope-fill"></i> Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone"><i class="bi bi-telephone-fill"></i> Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}">
+            <br><br>
+
+            <label for="address"><i class="bi bi-geo-alt-fill"></i> Address:</label>
+            <input type="text" id="address" name="address">
+            <br><br>
+
+            <label for="city"><i class="bi bi-buildings-fill"></i> City:</label>
+            <input type="text" id="city" name="city">
+            <br><br>
+
+            <label for="state"><i class="bi bi-map-fill"></i> State:</label>
+            <select id="state" name="state">
+                <option value="">Select State</option>
+                <option>Tamil Nadu</option>
+                <option>Kerala</option>
+                <option>Karnataka</option>
+                <option>Other</option>
+            </select>
+        </section>
+
+        <br>
+
+        <section>
+            <h2><i class="bi bi-mortarboard-fill"></i> Academic Details</h2>
+
+            <label for="college"><i class="bi bi-building-fill"></i> College Name:</label>
+            <input type="text" id="college" name="college" required>
+            <br><br>
+
+            <label for="department"><i class="bi bi-diagram-3-fill"></i> Department:</label>
+            <select id="department" name="department">
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Electronics and Communication</option>
+                <option>Mechanical Engineering</option>
+                <option>Other</option>
+            </select>
+            <br><br>
+
+            <label for="qualification"><i class="bi bi-award-fill"></i> Qualification:</label>
+            <select id="qualification" name="qualification">
+                <option value="">Select Qualification</option>
+                <option>Higher Secondary</option>
+                <option>Diploma</option>
+                <option>Undergraduate</option>
+                <option>Integrated M.Tech</option>
+                <option>Postgraduate</option>
+            </select>
+            <br><br>
+
+            <label for="year"><i class="bi bi-calendar-check-fill"></i> Year of Study:</label>
+            <select id="year" name="year">
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Fourth Year</option>
+                <option>Final Year</option>
+            </select>
+            <br><br>
+
+            <label for="rollno"><i class="bi bi-card-text"></i> Register Number:</label>
+            <input type="text" id="rollno" name="rollno">
+            <br><br>
+
+            <label for="percentage"><i class="bi bi-graph-up-arrow"></i> Percentage / CGPA:</label>
+            <input type="number" id="percentage" name="percentage"
+                   min="0" max="100" step="0.01">
+        </section>
+
+        <br>
+
+        <section>
+            <h2><i class="bi bi-lightbulb-fill"></i> Skills and Interests</h2>
+
+            <label><i class="bi bi-code-slash"></i> Technical Skills:</label>
+            <input type="checkbox" name="skills" value="Python"> Python
+            <input type="checkbox" name="skills" value="Java"> Java
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="C"> C
+            <br><br>
+
+            <label for="otherSkills"><i class="bi bi-tools"></i> Other Skills:</label>
+            <textarea id="otherSkills" name="otherSkills"
+                      rows="3" cols="30"></textarea>
+            <br><br>
+
+            <label for="interests"><i class="bi bi-stars"></i> Areas of Interest:</label>
+            <select id="interests" name="interests">
+                <option>Artificial Intelligence</option>
+                <option>Web Development</option>
+                <option>Data Science</option>
+                <option>Cybersecurity</option>
+                <option>App Development</option>
+            </select>
+            <br><br>
+
+            <label for="hobbies"><i class="bi bi-palette-fill"></i> Hobbies:</label>
+            <input type="text" id="hobbies" name="hobbies">
+        </section>
+
+        <br>
+
+        <section>
+            <h2><i class="bi bi-briefcase-fill"></i> Career Details</h2>
+
+            <label for="goal"><i class="bi bi-bullseye"></i> Career Goal:</label>
+            <textarea id="goal" name="goal" rows="3" cols="30"></textarea>
+            <br><br>
+
+            <label><i class="bi bi-building-check"></i> Interested in Internship?</label>
+            <input type="radio" name="internship" value="Yes"> Yes
+            <input type="radio" name="internship" value="No"> No
+            <br><br>
+
+            <label for="resume"><i class="bi bi-file-earmark-pdf-fill"></i> Upload Resume:</label>
+            <input type="file" id="resume" name="resume">
+            <br><br>
+
+            <label for="linkedin"><i class="bi bi-linkedin"></i> LinkedIn Profile:</label>
+            <input type="url" id="linkedin" name="linkedin">
+        </section>
+
+        <br>
+
+        <section>
+            <input type="checkbox" id="declaration" required>
+
+            <label for="declaration">
+                <i class="bi bi-shield-check"></i> I confirm that the information provided is correct.
+            </label>
+
+            <br><br>
+
+            <button type="submit">
+                <i class="bi bi-person-check-fill"></i> Register
+            </button>
+
+            <button type="reset">
+                <i class="bi bi-arrow-counterclockwise"></i> Clear Form
+            </button>
+        </section>
+
+    </form>
+
+    <hr>
+
+    <section>
+        <button class="register">
+            <a href="student-dashboard.html">
+                <i class="bi bi-rocket-takeoff-fill"></i> Start Learning!
+            </a>
+        </button>
+    </section>
+
+    <script>
+
+        let form = document.getElementById("registrationForm");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+
+            localStorage.setItem("studentName", name);
+
+            alert("Registration Successful!");
+
+            window.location.href = "student-dashboard.html";
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ask a Doubt - SkillBridge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+    <button onclick="history.back()" style="position: fixed; top: 20px; right: 20px; z-index: 9999; padding: 12px 20px; background: rgba(255,255,255,0.12); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.25); color: #ffe66d; font-family: Poppins, sans-serif; font-weight: bold; cursor: pointer; box-shadow: 4px 4px 12px rgba(0,0,0,0.25);"><i class="bi bi-arrow-left"></i> Back</button>
+        <h1><i class="bi bi-patch-question-fill"></i> Ask a Doubt</h1>
+
+        <p><i class="bi bi-chat-heart-fill"></i> Have a question? We are here to help you!</p>
+
+    </header>
+
+    <br>
+
+    <section>
+
+        <h2><i class="bi bi-question-circle-fill"></i> Submit Your Question</h2>
+
+        <p>Facing difficulties while learning? Submit your doubt and get help from our instructors.</p>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <label><i class="bi bi-book-half"></i> Doubt in Which Course?</label>
+
+            <br><br>
+
+            <select name="course" required>
+                <option value="">-- Select Your Course --</option>
+                <option value="python">Python Programming</option>
+                <option value="c">C Programming</option>
+                <option value="java">Java Programming</option>
+                <option value="web">Web Development</option>
+                <option value="ai">Artificial Intelligence</option>
+                <option value="ml">Machine Learning</option>
+                <option value="cyber">Cyber Security</option>
+                <option value="database">Database Management</option>
+            </select>
+
+            <br><br>
+
+            <label><i class="bi bi-bookmark-fill"></i> Topic:</label>
+
+            <br><br>
+
+            <input type="text" name="topic"
+            placeholder="Enter the topic" required>
+
+            <br><br>
+
+            <label><i class="bi bi-bar-chart-fill"></i> Difficulty Level:</label>
+
+            <br><br>
+
+            <input type="radio" name="level" value="Beginner">
+            <i class="bi bi-emoji-smile-fill"></i> Beginner
+
+            <input type="radio" name="level" value="Intermediate">
+            <i class="bi bi-lightbulb-fill"></i> Intermediate
+
+            <input type="radio" name="level" value="Advanced">
+            <i class="bi bi-fire"></i> Advanced
+
+            <br><br>
+
+            <label><i class="bi bi-chat-left-text-fill"></i> Describe Your Doubt:</label>
+
+            <br><br>
+
+            <textarea name="doubt" rows="6" cols="40"
+            placeholder="Explain your question in detail..."
+            required></textarea>
+
+            <br><br>
+
+            <label><i class="bi bi-paperclip"></i> Attach Reference (Optional):</label>
+
+            <br><br>
+
+            <input type="file" name="attachment"
+            accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+
+            <br><br>
+
+            <center>
+
+                <button type="submit" class="register1">
+                    <i class="bi bi-send-fill"></i> Submit Doubt
+                </button>
+
+                &nbsp;&nbsp;
+
+                <button type="reset" class="register1">
+                    <i class="bi bi-arrow-counterclockwise"></i> Clear Form
+                </button>
+
+            </center>
+
+        </form>
+
+    </section>
+
+    <br>
+
+    <section>
+
+        <h2><i class="bi bi-clipboard2-check-fill"></i> Guidelines</h2>
+
+        <ul>
+
+            <li><i class="bi bi-book-fill"></i> Select the correct course before submitting your doubt.</li>
+
+            <li><i class="bi bi-bookmark-check-fill"></i> Mention the exact topic you are struggling with.</li>
+
+            <li><i class="bi bi-pencil-square"></i> Explain your question clearly.</li>
+
+            <li><i class="bi bi-paperclip"></i> Attach screenshots or documents if necessary.</li>
+
+            <li><i class="bi bi-file-earmark-check-fill"></i> Submit only relevant files.</li>
+
+        </ul>
+
+    </section>
+
+    <br>
+
+    <section>
+
+        <h2><i class="bi bi-headset"></i> Need More Help?</h2>
+
+        <p>Our instructors are ready to help you understand difficult concepts.</p>
+
+        <p><b><i class="bi bi-clock-fill"></i> Expected Response Time:</b> 1-2 Hours</p>
+
+        <p><b><i class="bi bi-people-fill"></i> Support:</b> Student Learning Support Team</p>
+
+    </section>
+
+    <br>
+
+    <center>
+
+        <a href="student-dashboard.html" class="register1">
+            <i class="bi bi-arrow-left-circle-fill"></i> Back to Dashboard
+        </a>
+
+    </center>
+
+    <br>
+
+    <footer>
+
+        <p><i class="bi bi-mortarboard-fill"></i> 2026 SkillBridge. All Rights Reserved.</p>
+
+        <p><i class="bi bi-stars"></i> Empowering Students, Building Futures.</p>
+
+    </footer>
+
+</body>
+</html>

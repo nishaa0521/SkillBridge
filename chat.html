@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mentorship Chat - SkillBridge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+<button onclick="history.back()" style="position: fixed; top: 20px; right: 20px; z-index: 9999; padding: 12px 20px; background: rgba(255,255,255,0.12); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.25); color: #ffe66d; font-family: Poppins, sans-serif; font-weight: bold; cursor: pointer; box-shadow: 4px 4px 12px rgba(0,0,0,0.25);"><i class="bi bi-arrow-left"></i> Back</button>
+    <header class="header">
+
+        <h1><i class="bi bi-chat-square-dots-fill"></i> Mentorship Chat</h1>
+
+        <p><i class="bi bi-people-fill"></i> Connect and communicate with your mentor.</p>
+
+    </header>
+
+    <hr>
+
+    <section>
+
+        <h2><i class="bi bi-send-fill"></i> Send a Message</h2>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <label><i class="bi bi-chat-left-text-fill"></i> Enter Your Message:</label>
+
+            <br>
+
+            <textarea name="message" rows="6" cols="50"
+            placeholder="Type your message here..." required></textarea>
+
+            <br><br><br>
+
+            <label><i class="bi bi-paperclip"></i> Attach a File:</label>
+
+            <br>
+
+            <input type="file" name="attachment"
+            accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+
+            <br><br>
+
+            <button type="submit" class="register1">
+                <i class="bi bi-send-fill"></i> Send Message
+            </button>
+
+            <button type="reset" class="register1">
+                <i class="bi bi-arrow-counterclockwise"></i> Clear
+            </button>
+
+        </form>
+
+        <br><br><br>
+
+        <center>
+
+            <a href="student-dashboard.html" class="register1">
+                <i class="bi bi-arrow-left-circle-fill"></i> Back to Dashboard
+            </a>
+
+        </center>
+
+    </section>
+
+    <br>
+
+    <footer>
+
+        <p><i class="bi bi-mortarboard-fill"></i> 2026 SkillBridge. All Rights Reserved.</p>
+
+        <p><i class="bi bi-stars"></i> Empowering Students, Building Futures.</p>
+
+    </footer>
+
+</body>
+</html>
